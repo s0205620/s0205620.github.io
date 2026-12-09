@@ -1,0 +1,3 @@
+1.jpg, 2.jpg: scikit-learn sample images (china.jpg, flower.jpg), author Gaël Varoquaux, CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/
+3.jpg–8.jpg: scikit-image sample data (rocket, hubble_deep_field, coffee, astronaut, chelsea, horse). See individual image credits at https://scikit-image.org/docs/stable/api/skimage.data.html
+All images resized/cropped to 600 × 400 and JPEG compressed.
